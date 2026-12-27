@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <color name="primary">#FFB870</color>
+    <color name="on_primary">#4A2800</color>
+    <color name="background">#1A110F</color>
+    <color name="on_background">#EDE0DA</color>
+    <color name="surface">#1A110F</color>
+    <color name="status_bar">#1A110F</color>
+    <color name="card">#46342E</color>
+    <color name="on_card">#F2DDD5</color>
+</resources>
